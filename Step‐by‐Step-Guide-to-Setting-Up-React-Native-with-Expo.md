@@ -1,4 +1,4 @@
-### Step-by-Step Guide to Setting Up React Native with Expo  
+
 
 #### **Step 1: Download Necessary Tools**  
 1. Visit the official [[React Native website](https://reactnative.dev/)](https://reactnative.dev/)  
